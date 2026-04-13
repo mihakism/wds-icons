@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "/icons.html", "permanent": false }
+  ]
+}
